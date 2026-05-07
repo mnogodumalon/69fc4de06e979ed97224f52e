@@ -1,0 +1,4 @@
+- Veranstaltungsorte (veranstaltungsorte): name[string/text], adresse[string/textarea], kapazitaet[number], typ[lookup/select], foto[file], notizen[string/textarea]
+- Buchungen (buchungen): titel[string/text], veranstaltungsort[applookup/select], kuenstler[applookup/select], datum[date/date], uhrzeit[date/datetimeminute], status[lookup/select], bemerkungen[string/textarea]
+  → veranstaltungsort links to app_id 69fc4d410ab6479fb3d368d8
+  → kuenstler links to app_id 69fc4d8d1f02125aae48a81f

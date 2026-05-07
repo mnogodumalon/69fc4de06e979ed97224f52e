@@ -1,0 +1,35 @@
+{
+  "version": 1,
+  "forms": [
+    {
+      "entity": "veranstaltungsorte",
+      "app_id": "69fc4d410ab6479fb3d368d8",
+      "path": "/rest/apps/69fc4d410ab6479fb3d368d8/records",
+      "allowed_fields": [
+        "name",
+        "adresse",
+        "kapazitaet",
+        "typ",
+        "notizen"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Veranstaltungsorte — Formular"
+    },
+    {
+      "entity": "buchungen",
+      "app_id": "69fc4d8f158587dc076a9447",
+      "path": "/rest/apps/69fc4d8f158587dc076a9447/records",
+      "allowed_fields": [
+        "titel",
+        "datum",
+        "uhrzeit",
+        "status",
+        "bemerkungen"
+      ],
+      "pow": true,
+      "pow_difficulty": 50000,
+      "title": "Buchungen — Formular"
+    }
+  ]
+}
